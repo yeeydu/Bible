@@ -25,16 +25,11 @@ export default function AboutScreen() {
       </Text>
       <ItemSeparator />
       <Text style={[styles.subColaborate, { color: theme.color }]}>
-        Colaborate
+        See more apps and find the Bible online at:
       </Text>
-      <Text style={[styles.subColaborate, styles.link,]} onPress={() => Linking.openURL('https://buymeacoffee.com/extramedia19')}>
-        👉 By a Coffee
-      </Text >
-      <TouchableOpacity onPress={() => Linking.openURL('#')}>
-        <Text style={[styles.subColaborate, styles.link,]}>
-          👉 Donate
-        </Text>
-      </TouchableOpacity>
+      <Text style={[styles.subColaborate, styles.link,]} onPress={() => Linking.openURL('https://bible-apps.vercel.app')}>
+        🌐 bible-apps.vercel.app
+      </Text>
       {/* <Text style={[styles.subColaborate, styles.link,]} onPress={() => Linking.openURL('https://www.paypal.com/donate/?hosted_button_id=T9T42YNB9QJ2A')}>
         👉Donate
       </Text> */}
